@@ -1,0 +1,50 @@
+{
+  "customers": {
+    "files": [
+      "*customer*.csv",
+      "part-00003(1).csv"
+    ],
+    "primary_key": "customer_id"
+  },
+  "merchants": {
+    "files": [
+      "*merchant*.csv",
+      "part-00001.csv"
+    ],
+    "primary_key": "merchant_id"
+  },
+  "devices": {
+    "files": [
+      "*device*.csv",
+      "part-00021.csv"
+    ],
+    "primary_key": "device_id"
+  },
+  "payment_outcomes": {
+    "files": [
+      "*outcome*.csv",
+      "part-00028(2).csv",
+      "part-00018.csv.gz",
+      "part-00001.csv.gz"
+    ],
+    "primary_key": "transaction_id"
+  },
+  "transactions": {
+    "files": [
+      "*transaction*.csv"
+    ],
+    "primary_key": "transaction_id"
+  },
+  "labels": {
+    "files": [
+      "*label*.csv"
+    ],
+    "primary_key": "transaction_id"
+  },
+  "features": {
+    "files": [
+      "*feature*.csv"
+    ],
+    "primary_key": "transaction_id"
+  }
+}

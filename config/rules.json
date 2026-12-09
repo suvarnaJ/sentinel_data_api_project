@@ -1,0 +1,18 @@
+{
+  "_instructions": "Replace with exact thresholds and rules from class. Do not guess these values.",
+  "night_window_utc": {
+    "start_hour": 22,
+    "end_hour": 6,
+    "needs_class_confirmation": true
+  },
+  "velocity": {},
+  "high_risk_mcc": [],
+  "reason_codes": {
+    "R01": null,
+    "R02": null,
+    "R03": null,
+    "R04": null,
+    "R05": null,
+    "R06": null
+  }
+}

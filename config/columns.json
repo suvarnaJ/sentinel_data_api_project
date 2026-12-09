@@ -1,0 +1,54 @@
+{
+  "transaction_id": [
+    "transaction_id",
+    "txn_id"
+  ],
+  "customer_id": [
+    "customer_id",
+    "payer_id"
+  ],
+  "merchant_id": [
+    "merchant_id"
+  ],
+  "device_id": [
+    "device_id"
+  ],
+  "transaction_time": [
+    "transaction_time",
+    "timestamp",
+    "created_at",
+    "event_time"
+  ],
+  "amount": [
+    "amount",
+    "transaction_amount"
+  ],
+  "split": [
+    "split",
+    "data_split",
+    "dataset_split"
+  ],
+  "customer_latitude": [
+    "customer_latitude",
+    "customer_lat",
+    "payer_latitude"
+  ],
+  "customer_longitude": [
+    "customer_longitude",
+    "customer_lon",
+    "payer_longitude"
+  ],
+  "merchant_latitude": [
+    "merchant_latitude",
+    "merchant_lat"
+  ],
+  "merchant_longitude": [
+    "merchant_longitude",
+    "merchant_lon"
+  ],
+  "merchant_category": [
+    "merchant_category",
+    "mcc",
+    "merchant_mcc"
+  ]
+}
